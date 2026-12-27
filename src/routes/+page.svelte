@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { ColourPicker } from "$lib"
+    import { ColourPicker } from "#lib"
     import { MediaQuery } from "svelte/reactivity"
     import "../app.css"
     import ThemeToggle from "./ThemeToggle.svelte"
