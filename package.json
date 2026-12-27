@@ -41,7 +41,7 @@
         "format": "oxfmt"
     },
     "devDependencies": {
-        "@sveltejs/adapter-auto": "^8.0.0",
+        "@sveltejs/adapter-auto": "^10.0.0",
         "@sveltejs/kit": "^3.6.0",
         "@sveltejs/package": "^3.0.0",
         "@sveltejs/vite-plugin-svelte": "^7.4.0",
