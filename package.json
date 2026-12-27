@@ -14,6 +14,22 @@
         "type": "git",
         "url": "git+https://github.com/cooolbros/svelte-colourpicker.git"
     },
+    "files": [
+        "dist"
+    ],
+    "type": "module",
+    "types": "./dist/index.d.ts",
+    "svelte": "./dist/index.js",
+    "imports": {
+        "#lib": "./src/lib/index.js",
+        "#lib/*": "./src/lib/*"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "svelte": "./dist/index.js"
+        }
+    },
     "scripts": {
         "dev": "vite dev",
         "build": "vite build && pnpm package",
@@ -23,18 +39,6 @@
         "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
         "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
         "format": "oxfmt"
-    },
-    "exports": {
-        ".": {
-            "types": "./dist/index.d.ts",
-            "svelte": "./dist/index.js"
-        }
-    },
-    "files": [
-        "dist"
-    ],
-    "peerDependencies": {
-        "svelte": "^5.0.0"
     },
     "devDependencies": {
         "@sveltejs/adapter-auto": "^8.0.0",
@@ -49,12 +53,8 @@
         "typescript": "^6.0.3",
         "vite": "^8.4.5"
     },
-    "svelte": "./dist/index.js",
-    "types": "./dist/index.d.ts",
-    "type": "module",
-    "packageManager": "pnpm@12.30.1",
-    "imports": {
-        "#lib": "./src/lib/index.js",
-        "#lib/*": "./src/lib/*"
-    }
+    "peerDependencies": {
+        "svelte": "^5.0.0"
+    },
+    "packageManager": "pnpm@12.30.1"
 }

@@ -4,10 +4,7 @@
         "sourceMap": true,
         "strict": true
     },
-    "include": [
-        "src",
-        "vite.config.ts"
-    ]
+    "include": ["src", "vite.config.ts"]
     // Path aliases are handled by https://kit.svelte.dev/docs/configuration#alias
     //
     // If you want to overwrite includes/excludes, make sure to copy over the relevant includes/excludes

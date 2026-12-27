@@ -577,9 +577,12 @@
 
     .transparent {
         --bg: rgba(0, 0, 0, 0.1);
-        background-image: linear-gradient(45deg, var(--bg) 25%, transparent 25%, transparent 75%, var(--bg) 75%, var(--bg)),
+        background-image:
+            linear-gradient(45deg, var(--bg) 25%, transparent 25%, transparent 75%, var(--bg) 75%, var(--bg)),
             linear-gradient(45deg, var(--bg) 25%, transparent 25%, transparent 75%, var(--bg) 75%, var(--bg));
-        background-position: 0px 0px, 4px 4px;
+        background-position:
+            0px 0px,
+            4px 4px;
         background-size: 8px 8px;
     }
 
