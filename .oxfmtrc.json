@@ -1,0 +1,11 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"useTabs": false,
+	"singleQuote": false,
+	"trailingComma": "none",
+	"printWidth": 180,
+	"tabWidth": 4,
+	"semi": false,
+	"endOfLine": "crlf",
+	"sortPackageJson": false,
+}
